@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img"><title>篮球</title><defs><clipPath id="frame"><rect width="80" height="80" rx="16"/></clipPath></defs><g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round"><rect width="80" height="80" fill="none"/>
+<circle cx="40" cy="40" r="39" fill="#e7f0e9"/>
+<circle cx="40" cy="40" r="23" fill="#dc7950" stroke="#123b3a" stroke-width="2.6"/>
+<path d="M24 24Q39 39 56 56M23 55Q42 44 56 23M18 35Q35 38 35 62M45 18Q43 41 62 40" fill="none" stroke="#123b3a" stroke-width="2.9"/>
+</g></svg>

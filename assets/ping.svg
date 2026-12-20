@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img"><title>乒乓球</title><defs><clipPath id="frame"><rect width="80" height="80" rx="16"/></clipPath></defs><g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round"><rect width="80" height="80" fill="none"/>
+<circle cx="40" cy="40" r="39" fill="#e7f0e9"/>
+<path d="M19 30C17 45 31 57 44 52L49 47Q57 31 43 20Q25 10 19 30Z" fill="#c3442a"/>
+<path d="M45 42L63 58L56 64L39 48Z" fill="#123b3a"/>
+<path d="M31 52L51 33L50 45L45 50Z" fill="#123b3a"/>
+<circle cx="58" cy="24" r="6" fill="#123b3a"/>
+</g></svg>
