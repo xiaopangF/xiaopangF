@@ -4,7 +4,7 @@
 
 Hi, I’m **XiaopangF**. I study artificial intelligence at the University of Electronic Science and Technology of China (UESTC), where I started in 2025.
 
-I like turning textbook ideas into experiments. Lately I’ve been working on graph algorithms and asking **when a smaller search tree actually makes a solver faster**.
+I’m interested in **graph algorithms, machine learning and computer systems**. I like taking a question from a textbook and writing a small experiment to see what happens on a real machine.
 
 ### Selected projects
 
@@ -19,9 +19,19 @@ I like turning textbook ideas into experiments. Lately I’ve been working on gr
   </tr>
 </table>
 
+### Lab notes · Does a smaller search tree mean a faster solver?
+
+In GraphLab, I tested four vertex cover solvers on 30 graphs. Adding clique pruning to a maximum-degree baseline cut the node count by **52.0%** and runtime by **24.3%**. Adding a more expensive rule for breaking ties cut the node count by **56.4%** relative to the same baseline, but runtime fell by just **0.3%**.
+
+Next I want to find out how much of the variation under relabeling comes from the order in which the solver builds cliques.
+
+[Results](https://github.com/xiaopangF/GraphLab/blob/main/results/comparison.csv) · [Reproduction guide](https://github.com/xiaopangF/GraphLab/blob/main/REPRODUCTION.md)
+
 ### Below the surface of C
 
-Why does traversal order matter? My C experiments follow [arrays through the cache](https://github.com/xiaopangF/Cache-Array-Lab), [linked lists through virtual memory](https://github.com/xiaopangF/linux-memory-lab), and [recursive calls down the stack](https://github.com/xiaopangF/stack_frame_lab).
+- [Arrays and caches](https://github.com/xiaopangF/Cache-Array-Lab) · Why does scanning a matrix by rows or by columns change how long it takes?
+- [Linked lists and page faults](https://github.com/xiaopangF/linux-memory-lab) · What changes when a memory pool replaces one allocation per node?
+- [Recursion and stack frames](https://github.com/xiaopangF/stack_frame_lab) · What does each call leave on the stack, and when does a deep DFS run out of space?
 
 <details>
 <summary>Tools, reading and study plans</summary>
@@ -35,6 +45,8 @@ Why does traversal order matter? My C experiments follow [arrays through the cac
 
 ### Away from the keyboard
 
-I practice calligraphy by copying Yan Zhenqing’s *Yan Qinli Stele*. Su Shi’s *Cold Food Observance* is a favorite. On the erhu, I go from *Galloping War Horses* to *A Beautiful Night*.
+**Calligraphy** · I practice by copying Yan Zhenqing’s *Yan Qinli Stele*. I especially love the changing rhythm of Su Shi’s *Cold Food Observance*.
 
-I play table tennis and basketball. Watching Fan Zhendong makes me more nervous than playing does. My drink of choice is **milk tea, hold the coffee**.
+**Table tennis** · Watching Fan Zhendong play makes me more nervous than playing a match myself.
+
+**Basketball** · Always up for a pickup game, even if my shot is a work in progress.
